@@ -1,0 +1,21 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio / IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+
+# Local planning notes
+Loyalty Points API Plan.md
+*.docx
+*.postman_collection.json
